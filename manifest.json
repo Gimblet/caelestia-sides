@@ -1,0 +1,19 @@
+{
+  "id": "calestia-sides",
+  "name": "Caelestia Sides",
+  "version": "1.0.0",
+  "minNoctaliaVersion": "3.6.0",
+  "author": "Gimblet",
+  "license": "MIT",
+  "repository": "https://github.com/gimblet/caelestia-sides",
+  "description": "A plugin that aims to replicate Caelestia actions when your mouse hovers over the left, right, top or bottom. (Only when the bar is set to framed)",
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "dependencies": {
+    "plugins": []
+  },
+  "metadata": {
+    "defaultSettings": {}
+  }
+}
